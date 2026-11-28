@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · HomeLedger</title>
+<meta name="description" content="HomeLedger — a household budget site: income, spending, budgets, bills and savings goals for November 2026, all working offline.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">◆ HomeLedger</a>
+  <nav class="nav" aria-label="Sections">
+    <a data-nav href="#/">Dashboard</a>
+    <a data-nav href="#/transactions">Transactions</a>
+    <a data-nav href="#/budgets">Budgets</a>
+    <a data-nav href="#/goals">Goals</a>
+    <a data-nav href="#/reports">Reports</a>
+  </nav>
+  <span class="month-tag">November 2026</span>
+</header>
+<main id="view" class="view" aria-live="polite"></main>
+<footer class="foot">
+  <span>HomeLedger — the household books for Maya &amp; Jordan. Figures are November 2026 records, stored only in this browser.</span>
+  <button class="btn ghost small" data-action="reset">Reset demo data</button>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
